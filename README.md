@@ -18,4 +18,4 @@ I hope that this brings an air of wonder to your terminal as it has mine.
 
 ---
 
-kris@8pi.ca // https://buymeacoffee.com/ajcrowley
+If you have appreciated this, or any of the free software that I have written and continue to write, please consider [buying me a coffee](https://buymeacoffee.com/ajcrowley)☕. It's never expected, and always appreciated.
